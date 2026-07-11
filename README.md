@@ -1,67 +1,16 @@
-# 🍱 ResQMeal – AI-Powered Surplus Food Redistribution Platform
+# React + Vite
 
-ResQMeal is an AI-powered platform that bridges the gap between food donors, NGOs, and delivery partners to reduce food waste and fight hunger. The system intelligently analyzes donated food, identifies the most suitable NGO, assigns a delivery agent, and provides real-time tracking until the food reaches its destination.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-The platform leverages AI agents to automate food quality assessment, recipient discovery, allocation, route planning, communication, and impact analysis, enabling a fast, transparent, and efficient food redistribution process.
+Currently, two official plugins are available:
 
-## ✨ Key Features
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-* 👤 Multi-role authentication (Donor, NGO, Delivery Agent, Admin)
-* 🍲 Food donation with image upload and detailed information
-* 🤖 AI-powered food analysis and allocation
-* 🏢 Smart NGO recommendation based on capacity, distance, and urgency
-* 🚚 Delivery partner assignment with live tracking
-* 🗺️ Route visualization using Google Maps
-* 📡 Real-time updates using Socket.IO
-* 📊 Impact dashboard showing meals saved, food rescued, and CO₂ reduction
-* 🔔 Automated notifications for all stakeholders
-* 📱 Responsive and user-friendly interface
+## React Compiler
 
-## 🛠️ Tech Stack
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Frontend
+## Expanding the Oxlint configuration
 
-* React.js
-* Vite
-* Tailwind CSS
-
-### Backend
-
-* Node.js
-* Express.js
-* MongoDB
-* Mongoose
-* JWT Authentication
-* bcrypt
-* Multer
-* Socket.IO
-
-### AI & APIs
-
-* Google Gemini API
-* Google Maps API
-* AI Agent Architecture
-
-## 🧠 AI Agent Workflow
-
-1. Vision Agent – Analyzes donated food.
-2. Need Discovery Agent – Finds suitable NGOs.
-3. Allocation Agent – Selects the best NGO.
-4. Routing Agent – Assigns delivery partners and plans routes.
-5. Communication Agent – Generates automated notifications.
-6. Impact Agent – Calculates social and environmental impact metrics.
-
-## 🚀 Project Workflow
-
-Donor → Upload Food → AI Analysis → NGO Selection → NGO Acceptance → Delivery Agent Assignment → Live Tracking → Food Delivered → Impact Dashboard Updated
-
-## 🌍 Problem Statement
-
-Millions of tons of edible food are wasted every year while many people continue to face food insecurity. ResQMeal minimizes this gap by creating an intelligent, real-time food redistribution ecosystem powered by AI.
-
-## 🎯 Our Mission
-
-To build a smarter, faster, and more sustainable food rescue network that reduces food waste, supports NGOs, and ensures surplus food reaches those who need it most.
-
----
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
