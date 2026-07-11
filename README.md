@@ -65,4 +65,3 @@ To build a smarter, faster, and more sustainable food rescue network that reduce
 
 ---
 
-**Built for Generative AI Hackathon 2026 🚀**
